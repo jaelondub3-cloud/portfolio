@@ -1,0 +1,11 @@
+Jaelon Williams
+CSS Grid Layout
+
+CSS Grid is a two-dimensional layout system that organizes elements into rows and columns. A parent element becomes a grid container with display: grid, and its children become grid items. Developers can set column sizes, gaps, and areas that items occupy.
+
+Floats were designed to let text wrap around elements and require extra care when used for page columns. Absolute positioning places elements at specified offsets and removes them from normal document flow. Grid coordinates the sizes and alignment of items within a shared layout. Flexible tracks, minmax(), and auto-fit can adjust columns to the available width. Media queries can also change the grid arrangement for different screens. These features make Grid useful for responsive designs because developers can adapt the layout while keeping the same HTML content.
+
+Source
+W3C, CSS Grid Layout Module Level 1
+https://www.w3.org/TR/css-grid-1/
+Accessed December 9, 2026

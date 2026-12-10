@@ -1,0 +1,8 @@
+Jaelon Williams
+CSS Working Group exploration
+
+The W3C CSS page shows how CSS develops through separate specifications for features such as fonts, colors, and layout. Its news includes updates to CSS Color Level 5 and CSS Fonts Level 4. The standards table distinguishes completed recommendations from drafts that are still being developed. I also discovered that the CSS Snapshot brings together specifications ready for implementation. This helps me understand why CSS features can be at different stages even though they belong to the same language. Developers can participate by raising issues in the CSS editors' drafts repository on GitHub.
+
+Source
+https://www.w3.org/Style/CSS/
+Accessed December 9, 2026

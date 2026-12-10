@@ -1,0 +1,13 @@
+Jaelon Williams
+Chapter 8 - Using Tables
+December 10, 2026
+
+The first cell in rows two through five uses a table header (th) because the product name labels the sales values in that row. Using scope="row" makes this relationship explicit for assistive technology, such as screen readers.
+
+To left-align only these row headers, add the following rule to apply08.css:
+
+th[scope="row"] {
+    text-align: left;
+}
+
+This selector targets the product labels while leaving the column headings unchanged. This rule is an explanation for the extension question; it is not applied to the required table styling.

@@ -1,0 +1,64 @@
+/*
+Author: Jaelon Williams
+Date: December 10, 2026
+File Name: apply08.css
+*/
+
+/* CSS Reset */
+body, main, footer, table {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+/* Style rule for body */
+body {
+    background-color: #f4f9e1;
+}
+
+/* Style rule for the container */
+#container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+/* Style for the footer element */
+footer {
+    font-size: .70em;
+    text-align: center;
+}
+
+/* Center the table and give it a green outer border. */
+table {
+    width: 80%;
+    margin: 0 auto;
+    border: 3px solid #71881b;
+}
+
+/* Collapse table borders and add spacing around table content. */
+table, tr, th, td {
+    border-collapse: collapse;
+    padding: 2%;
+}
+
+/* Enlarge and space the table caption. */
+caption {
+    font-size: 2em;
+    padding: 2%;
+    margin-top: 2%;
+}
+
+/* Outline every header and data cell. */
+th, td {
+    border: 1px solid #7188bb;
+}
+
+/* Center the quarterly sales values. */
+td {
+    text-align: center;
+}
+
+/* Shade odd-numbered rows to help readers follow the data. */
+tr:nth-child(odd) {
+    background-color: #d3e788;
+}

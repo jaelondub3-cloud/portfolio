@@ -1,0 +1,7 @@
+Jaelon Williams
+Chapter 7 - Semantic Elements and Columns
+December 10, 2026
+
+Another method for creating columns is CSS Flexbox. Set a container to display: flex, enable flex-wrap: wrap, and give its children suitable flex-basis values to create multiple columns. Media queries can adjust those values for different screen widths. CSS multi-column layout (column-count or columns) can also divide continuous text into columns.
+
+Implementation note: The overview mentions three desktop columns, but steps 13 and 14 explicitly require four columns and an aside spanning four columns. This project follows those numbered steps.

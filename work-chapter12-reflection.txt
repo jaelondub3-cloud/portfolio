@@ -1,0 +1,23 @@
+Jaelon Williams
+Chapter 12 | Turning Services into a dropdown
+
+To turn Services into a dropdown, I would replace its list item inside the navbar with the example below. The .dropdown class on the list item keeps the trigger and its menu together. On the button, .dropdown-toggle adds the arrow, and data-toggle="dropdown" tells Bootstrap 4.6 to open or close the menu when someone selects Services.
+
+The .dropdown-menu class marks the panel that holds the choices. Each link uses .dropdown-item so the whole row is selectable. The button starts with aria-expanded="false", and Bootstrap updates that value when the menu opens or closes. This uses the same jQuery and Bootstrap bundle already loaded by the page.
+
+Example markup for a site with design and support pages:
+
+<li class="nav-item dropdown">
+  <button class="btn btn-link nav-link dropdown-toggle" type="button"
+    id="servicesMenu" data-toggle="dropdown"
+    aria-haspopup="true" aria-expanded="false">
+    Services
+  </button>
+  <div class="dropdown-menu" aria-labelledby="servicesMenu">
+    <a class="dropdown-item" href="design.html">Web Design</a>
+    <a class="dropdown-item" href="support.html">Technical Support</a>
+  </div>
+</li>
+
+Source: Bootstrap 4.6 documentation, Navbar (Nav)
+https://getbootstrap.com/docs/4.6/components/navbar/#nav
